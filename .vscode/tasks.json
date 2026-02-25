@@ -1,0 +1,29 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Engine",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "src/main.cpp",
+        "src/glad.c",
+        "-I./libs/glad/include",
+        "-I./libs/glfw-3.4.bin.WIN64/include",
+        "-L./libs/glfw-3.4.bin.WIN64/lib-mingw-w64",
+        "-lglfw3",
+        "-lopengl32",
+        "-lgdi32",
+        "-luser32",
+        "-lkernel32",
+        "-lshell32",
+        "-o",
+        "engine.exe"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    }
+  ]
+}
